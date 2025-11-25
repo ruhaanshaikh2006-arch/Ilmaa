@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>I Love You Sooo Much Ilmaaa</title>
+  <style>
+    :root{
+      --bg:#fff7fb;
+      --pink-1:#ffd7e6;
+      --pink-2:#ffc0d4;
+      --accent:#ff7aa2;
+      --text:#3b2b2b;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--bg), #fff0f6);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+
+    .petal-bg{
+      position:fixed; inset:0; z-index:0;
+      background-image: radial-gradient(circle at 10% 20%, rgba(255,192,203,0.25) 0 15%, transparent 16%),
+                        radial-gradient(circle at 80% 70%, rgba(255,215,230,0.20) 0 18%, transparent 19%);
+      pointer-events:none;
+    }
+
+    .hero{
+      text-align:center;
+      padding:3.5rem 1rem 2rem;
+      position:relative;
+      z-index:2;
+    }
+
+    .hero h1{
+      margin:0;
+      font-size:2.4rem;
+      letter-spacing:1px;
+      color:var(--accent);
+      text-shadow:0 2px 0 rgba(255,255,255,0.6);
+    }
+
+    .subtitle{color:#6b3b4c; margin-top:0.5rem; font-weight:600;}
+
+    .container{max-width:980px;margin:1rem auto;padding:1rem; position:relative; z-index:2;}
+
+    .gallery{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:1rem;}
+    .img-wrap{width:calc(50% - 12px);max-width:420px;border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(203,70,120,0.08);}
+    .img-wrap img{display:block;width:100%;height:auto;}
+
+    .love-text{background:linear-gradient(180deg, rgba(255,247,250,0.9), rgba(255,240,250,0.95));padding:1.2rem;border-radius:12px;border:1px solid rgba(255,192,203,0.35);}
+
+    .love-text h2{color:#9b2e4a;}
+    .love-text p{line-height:1.6;margin:0.8rem 0;}
+
+    .quote-block{background:rgba(255,240,247,0.7);padding:0.8rem;border-radius:10px;margin:0.8rem 0;border-left:4px solid var(--accent);}
+
+    .poetry{background:linear-gradient(90deg, rgba(255,235,243,0.6), rgba(255,245,248,0.6));padding:0.8rem;border-radius:10px;margin:0.8rem 0;}
+
+    .poem{font-style:italic;margin-top:0.4rem;}
+
+    .arabic-quote{margin-top:0.6rem;padding:0.6rem;border-radius:8px;background:rgba(255,250,250,0.6);border:1px dashed rgba(255,140,170,0.15)}
+
+    .apology{margin-top:0.8rem;padding:0.6rem;background:rgba(255,240,244,0.6);border-radius:8px;border:1px solid rgba(255,200,220,0.5)}
+
+    .proposal{margin-top:1rem;padding:1rem;border-radius:12px;background:linear-gradient(90deg,#fff0f4,#ffeef6);text-align:center;border:2px solid rgba(255,120,160,0.12);font-size:1.1rem}
+
+    .proposal-buttons{
+      display:flex;
+      gap:1rem;
+      justify-content:center;
+      margin-top:1rem;
+      flex-wrap:wrap;
+    }
+
+    button{
+      padding:0.75rem 1.5rem;
+      font-size:1rem;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:600;
+      transition:all 0.3s ease;
+    }
+
+    .btn-yes{
+      background:var(--accent);
+      color:white;
+    }
+
+    .btn-yes:hover{
+      background:#ff5a88;
+      transform:scale(1.05);
+    }
+
+    .btn-no{
+      background:#e0e0e0;
+      color:var(--text);
+    }
+
+    .btn-no:hover{
+      background:#d0d0d0;
+    }
+
+    .response{
+      margin-top:1.5rem;
+      padding:1rem;
+      border-radius:10px;
+      text-align:center;
+      display:none;
+    }
+
+    .response.yes{
+      background:linear-gradient(90deg, rgba(255,120,160,0.1), rgba(255,200,220,0.1));
+      border:2px solid var(--accent);
+      display:block;
+    }
+
+    .response.yes p{
+      color:var(--accent);
+      font-size:1.2rem;
+      font-weight:600;
+      margin:0;
+    }
+
+    .response.no{
+      background:linear-gradient(90deg, rgba(200,200,200,0.1), rgba(220,220,220,0.1));
+      border:2px solid #999;
+      display:block;
+    }
+
+    .response.no p{
+      color:#666;
+      font-size:1rem;
+      margin:0;
+    }
+
+    .footer{text-align:center;padding:1rem;color:#6a4b56;font-size:0.95rem;}
+
+    @media(max-width:640px){
+      .img-wrap{width:100%;}
+      .hero h1{font-size:1.6rem}
+      .proposal-buttons{gap:0.5rem;}
+      button{padding:0.6rem 1rem;font-size:0.9rem;}
+    }
+  </style>
+</head>
+<body>
+  <div class="petal-bg"></div>
+  <header class="hero">
+    <h1>I Love You Sooo Much Ilmaaa</h1>
+    <p class="subtitle">To Ilmaa — my love, my life, my reason.</p>
+  </header>
+
+  <main class="container">
+    <section class="gallery">
+      <div class="img-wrap"><img src="assets/image1.jpg" alt="Ilmaa photo 1"></div><div class="img-wrap"><img src="assets/image2.jpg" alt="Ilmaa photo 2"></div><div class="img-wrap"><img src="assets/image3.jpg" alt="Ilmaa photo 3"></div><div class="img-wrap"><img src="assets/image4.jpg" alt="Ilmaa photo 4"></div>
+    </section>
+
+    <section class="love-text">
+      <h2>About You</h2>
+      <p>From the moment I met you, the world felt softer. Your smile lights up every room and your gentle presence calms the most restless parts of me. I watch you in awe — the way you carry yourself with quiet grace, the kindness in your eyes, and I find myself falling in love all over again.</p>
+
+      <p>You have changed me in the most beautiful ways. Because of you I'm kinder, braver, and more patient. You taught me how to listen, how to care without expecting anything in return, and how to find joy in small moments. You helped me become the best version of myself.</p>
+
+      <p>Your beauty is not only in your face but in your actions — your compassion, your laughter, and the way you lift others up. When I look at you I see strength and softness woven together; a heart that loves deeply and a spirit that shines bright.</p>
+
+      <p>I'm grateful for every conversation, every smile, every challenge we've faced together. You've stood by me and believed in me when I couldn't. I promise to be there for you just the same — to support your dreams, to share your burdens, and to celebrate your victories.</p>
+
+      <p>You're my anchor and my adventure. I love the way you make ordinary days feel special. I think about you all the time — your laugh, your voice, the way you look at the world. I love you more than words can say, Ilmaa.</p>
+
+      <h3>Words from my heart</h3>
+      <div class="quote-block">
+        <p><strong>You're The Best Thing That Ever Happened To Me, I Love Your Face, Your Smile, Personality, Everything.
+        You're Absolutely Perfect In My Eyes. You Mean So Much To Me.</strong></p>
+
+        <p><strong>You've Made Me A Better, Brighter Person. I Love You Through Your Worst, And Your Best, And Everything In Between.
+        I Feel Like The Luckiest Person In The World When I'm With You. I Love You More Than Words Can Express, Don't Think Could Live Without You, Without Your Presence.</strong></p>
+
+        <p><strong>I Support You Through Everything You Do. I Feel So Safe When I'm With You, I Can Be Myself.
+        When You're Happy, I'm Even Happier Seeing You Happy.
+        I'm Here For You No Matter What, I Want You To Tell Me Your Problems And I Want You To Tell Me Your Successes.
+        I Think About You All The Time
+        I LOVE YOU SOOO MUCH MY LOVE, MY WIFE</strong></p>
+      </div>
+
+      <div class="poetry">
+        <p><em>"There's this poetry and the moment I read it my first thought was you"</em></p>
+        <p class="poem">I Wish I Was One Of Your Tears So That I'd Be Born In Your Eyes, Run Down Your Cheeks And Die On Your Lips.</p>
+        <p>Even these words can't come close to defining your beauty. You matter the most to me; I want to hold your hand at every step.</p>
+      </div>
+
+      <div class="arabic-quote">
+        <p><strong>Arabic saying (translated):</strong></p>
+        <p>"Without you I exist, but I do not live. I move but I do not arrive. I breathe, but I do not feel alive without you."</p>
+      </div>
+
+      <div class="apology">
+        <h4>From my heart — I'm sorry</h4>
+        <p>I'm sorry I've hurt you many times. I apologize for every time I've made you cry. I love you more than I express, I care more than I show. I promise to try harder, to be more thoughtful, and to always protect your heart.</p>
+      </div>
+
+      <div class="proposal">
+        <p><strong>ILMA MUBARIK KHAN….WILL YOU MARRY THIS IDIOT?? ❤️</strong></p>
+        <div class="proposal-buttons">
+          <button class="btn-yes" onclick="respondYes()">Yes! ❤️</button>
+          <button class="btn-no" onclick="respondNo()">No</button>
+        </div>
+        <div class="response" id="response"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with love ❤️ • Flowers, petals and warm thoughts for Ilmaa</p>
+  </footer>
+
+  <script>
+    function respondYes() {
+      const responseDiv = document.getElementById('response');
+      responseDiv.className = 'response yes';
+      responseDiv.innerHTML = '<p>🎉 YES! I'm the happiest person in the world! I love you so much! 💕</p>';
+    }
+
+    function respondNo() {
+      const responseDiv = document.getElementById('response');
+      responseDiv.className = 'response no';
+      responseDiv.innerHTML = '<p>Oh no... but I'll keep loving you and hoping you'll change your mind! 💔</p>';
+    }
+  </script>
+</body>
+</html>
